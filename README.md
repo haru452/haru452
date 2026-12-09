@@ -1,6 +1,6 @@
 ## Hi, I'm Haru.
 - I'm a CS student.
-- I'm currently learning Unity and machine learning.
+- I'm currently learning Unity, machine learning, and image processing.
 -  I'm interested in aircraft.
 
 ## Projects
