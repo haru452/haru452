@@ -1,6 +1,7 @@
-## Hi Im haru.
-- I am major in computer science.
-- I’m currently learning Unity 
+## Hi Im Haru.
+- I am CS student
+- I’m currently learning Unity and machine learning.
+- Now I am interested in aircraft. 
 
 <!--
 **haru452/haru452** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
