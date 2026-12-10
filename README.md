@@ -4,7 +4,7 @@
 - I'm interested in aerospace engineering, especially aerodynamics.
 
 ## Projects
+-  [homare-ai](https://github.com/haru452/homare-ai): A local AI companion that chats with me by voice while I play or make games.
 - [flight-simulator-in-vrchat](https://github.com/haru452/flight-simulator-in-vrchat): My first flight simulation game, made with Unity.
 - Now I'm working on a more realistic flight simulator.
--  [homare-ai](https://github.com/haru452/homare-ai): A local AI companion that chats with me by voice while I play or make games.
 
