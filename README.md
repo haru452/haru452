@@ -1,7 +1,7 @@
 ## Hi, I'm Haru.
 - I'm a CS student.
 - I'm currently learning Unity and machine learning.
--  I'm interested in aircraft.
+-  I'm interested in aerodynamics.
 
 ## Projects
 - [New-Project2](https://github.com/haru452/New-Project2): My first flight simulation game, made with Unity.
