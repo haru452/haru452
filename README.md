@@ -1,7 +1,7 @@
 ## Hi, I'm Haru.
 - I'm a CS student.
 - I'm currently learning Unity and machine learning.
-- I'm interested in aerospace engineering.
+- I'm interested in aerospace engineering.(But I started to learn recently)
 
 ## Projects
 -  [homare-ai](https://github.com/haru452/homare-ai): A local AI companion that chats with me by voice while I play or make games.
